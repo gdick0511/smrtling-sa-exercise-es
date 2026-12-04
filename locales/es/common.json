@@ -1,0 +1,40 @@
+{
+    "smartling":{
+        "translate_paths":[
+            {
+                "path":"/*/content",
+                "key":"/*/key",
+                "character_limit":"/*/character_limit"
+            }
+        ],
+        "string_format_paths": "html: /html/content, markdown: /markdown/content",
+        "placeholder_format_custom": [
+            "\\[.+?\\]",
+            "\\{\\[.+?\\}\\}"
+        ]
+    },
+    "txt":
+    {
+        "character_limit": 255,
+        "key": "body.title",
+        "content": "Traducir para cualquier mercado, automáticamente"
+    },
+    "markdown":
+    {
+        "character_limit": 5000,
+        "key": "body.headline",
+        "content": "MARKETING\n=========\n\n**Contenido que convierta en todos los idiomas**\nMantener cada mercado fiel a la marca y al mensaje, con controles de calidad incorporados para que el contenido localizado convierta tanto como el original.\n\n"
+    },
+    "html":
+    {
+        "character_limit": 5000,
+        "key": "body.main",
+        "content": "<h3>Ofrecemos {{count_integrations}}+ integraciones preconstruidas con:</h3><ul><li><strong>CMS</strong><span> </span>como WordPress, Adobe Experience Manager, Contentful, Drupal y Sitecore</li><li><strong>CRM y plataformas</strong><span> </span>de soporte como Salesforce y Zendesk</li><li><strong>Herramientas</strong><span> </span>de marketing como Marketo y HubSpot</li><li><strong>Repositorios</strong><span> </span>de código como GitHub y Bitbucket</li><li><strong>Almacenamiento en</strong><span> </span>la nube como Google Drive y Dropbox</li></ul>"
+    },
+    "footer":
+    {
+        "character_limit": 255,
+        "key": "footer.copyright",
+        "content": "© [year] Smartling, Inc."
+    }
+}
