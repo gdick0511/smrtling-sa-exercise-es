@@ -1,4 +1,18 @@
 {
+    "smartling":{
+        "translate_paths":[
+            {
+                "path":"/*/content",
+                "key":"/*/key",
+                "character_limit":"/*/character_limit"
+            }
+        ],
+        "string_format_paths": "html: /html/content, markdown: /markdown/content",
+        "placeholder_format_custom": [
+            "\\[.+?\\]",
+            "\\{\\[.+?\\}\\}"
+        ]
+    },
     "txt":
     {
         "character_limit": 255,
